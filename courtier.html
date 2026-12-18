@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le courtier | DL Assurances</title>
+<meta name="claude:search" content="Présentation d'un courtier en assurances indépendant et de sa méthode en trois temps : écoute, comparaison, accompagnement. Texte qui s'allume au défilement et vague orange parcourue par une goutte.">
+<script>document.documentElement.classList.add('js');setTimeout(()=>{if(!window.__ok)document.documentElement.classList.add('all','ready')},2000)</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+<div id="veil" aria-hidden="true"><svg viewBox="0 0 120 80"><path d="M10 44C10 14 110 14 110 44Q97.5 36 85 44Q72.5 36 60 44Q47.5 36 35 44Q22.5 36 10 44ZM60 18V66a6 6 0 0 1-12 0"/></svg></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="cp" clipPathUnits="objectBoundingBox"><path d="M0,.56 C0,.2 .22,0 .5,0 C.78,0 1,.2 1,.56 L1,.93 Q.875,.85 .75,.94 Q.625,.85 .5,.94 Q.375,.85 .25,.94 Q.125,.85 0,.93 Z"/></clipPath></defs></svg>
+<nav id="nav" aria-label="Navigation principale">
+  <a class="logo" href="index.html"><img src="logo.webp" alt="DL Assurances, accueil"></a>
+  <ul><li><a href="particuliers.html"><svg viewBox="0 0 44 14"><path pathLength="1" d="M2 13C8 3 36 3 42 13"/></svg>Particuliers</a></li><li><a href="professionnels.html"><svg viewBox="0 0 44 14"><path pathLength="1" d="M2 13C8 3 36 3 42 13"/></svg>Professionnels</a></li><li><a href="courtier.html" aria-current="page"><svg viewBox="0 0 44 14"><path pathLength="1" d="M2 13C8 3 36 3 42 13"/></svg>Le courtier</a></li><li><a href="contact.html"><svg viewBox="0 0 44 14"><path pathLength="1" d="M2 13C8 3 36 3 42 13"/></svg>Contact</a></li></ul>
+  <a class="btn cta rain" href="devis.html">Devis gratuit</a>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><i></i><i></i></button>
+</nav>
+<div id="sheet" aria-hidden="true"><a href="index.html">Accueil</a><a href="particuliers.html">Particuliers</a><a href="professionnels.html">Professionnels</a><a href="courtier.html">Le courtier</a><a href="contact.html">Contact</a><a href="devis.html">Devis gratuit</a></div>
+<header class="phead rainhost has-img" data-ux=".3">
+  <canvas id="rain" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"></canvas>
+  <div class="in">
+    <p class="crumb"><a href="index.html">Accueil</a> / Le courtier</p>
+    <h1><span class="ln"><span>Le courtier</span></span><span class="ln"><span>à vos côtés</span></span></h1>
+    <p class="lead">Courtier indépendant, conseils personnalisés. Un seul interlocuteur pour comparer, souscrire et vous défendre.</p>
+    
+  </div>
+  <div class="pimg"><img data-par src="img/courtier.webp" alt=""></div>
+  <div class="hem slide" style="background:var(--bg)"></div>
+</header>
+<main>
+<section id="broker" class="band">
+  <div class="in mani">
+    <p class="big" id="big">Un courtier indépendant ne travaille pour aucune compagnie. Il travaille pour vous : il écoute, compare plusieurs assureurs et négocie la couverture qui vous ressemble, au meilleur prix.</p>
+    <div class="facts">
+      <div data-r="rise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 18 0H3ZM12 3v1M12 12v6a2 2 0 0 0 4 0"/></svg><p><b>Un seul interlocuteur</b><span>Particuliers et professionnels, tous vos contrats suivis par la même personne.</span></p></div>
+      <div data-r="rise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M4 12h16M4 17h7M17 4l3 3-3 3M14 14l3 3-3 3"/></svg><p><b>Plusieurs assureurs comparés</b><span>Nous mettons les offres en concurrence pour vous.</span></p></div>
+      <div data-r="rise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M17 7H9.5a2.5 2.5 0 0 0 0 5h5a2.5 2.5 0 0 1 0 5H6"/></svg><p><b>Devis gratuit</b><span>Une étude sans engagement de vos contrats actuels.</span></p></div>
+    </div>
+  </div>
+</section>
+<section class="pband"><img data-par src="img/equipe.webp" alt="Des conseillers échangent autour d'un poste de travail"><p class="in" data-r="rise">Des conseils personnalisés, quel que soit votre profil.</p></section>
+<section id="methode" class="band">
+  <div class="in">
+    <h2 data-r="wipe">Trois temps,<br>zéro jargon</h2>
+    <div class="track" id="track">
+      <svg aria-hidden="true" id="trackSvg"><path class="ghost" id="ghost"/><path class="wave" id="wave" pathLength="1"/><path class="dropl" id="dropl" d="M0-12C4-5 7-1 7 3a7 7 0 0 1-14 0c0-4 3-8 7-15Z"/></svg>
+      <div class="steps">
+        <div class="step" data-r="unfold"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9l-5 4V5ZM8 9h8M8 12h5"/></svg><h3>On vous écoute</h3><p>Votre situation, vos biens, votre activité, votre budget. Nous analysons aussi vos contrats en cours pour repérer doublons et trous de garantie.</p></div>
+        <div class="step" data-r="unfold"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 20h14M4 8h16M4 8l-2.5 6a3 3 0 0 0 5 0ZM20 8l-2.5 6a3 3 0 0 0 5 0Z"/></svg><h3>On compare</h3><p>Nous consultons plusieurs assureurs et vous présentons les offres côte à côte, garanties et franchises expliquées simplement.</p></div>
+        <div class="step" data-r="unfold"><svg class="si" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 18 0H3ZM12 12v6a2 2 0 0 0 4 0"/></svg><h3>On reste là</h3><p>Souscription, changement de situation, sinistre : vous gardez le même conseiller qui défend vos intérêts dans la durée.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="band cta-band"><div class="in">
+  <h2 data-r="rise">Comparez vos assurances et économisez</h2>
+  <div class="next" style="margin:0" data-r="drop"><a class="btn rain" href="devis.html">Devis gratuit</a><a class="btn dark rain" href="tel:+33698456572">06 98 45 65 72</a></div>
+</div></section>
+</main>
+<footer>
+  <div class="in">
+    <a href="index.html"><img src="logo.webp" alt="DL Assurances"></a>
+    <p>DL Assurances, courtier indépendant.<br>Particuliers et professionnels.</p>
+    <p><a href="particuliers.html">Particuliers</a> · <a href="professionnels.html">Professionnels</a> · <a href="courtier.html">Le courtier</a> · <a href="devis.html">Devis gratuit</a> · <a href="contact.html">Contact</a></p>
+    <p class="credit">Photos : Unsplash, licence libre.</p>
+    <p><a href="tel:+33698456572">06 98 45 65 72</a><br><a href="mailto:dl.courtierassurances@gmail.com">dl.courtierassurances@gmail.com</a></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
